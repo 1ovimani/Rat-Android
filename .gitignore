@@ -1,0 +1,12 @@
+# Android/Gradle
+.gradle/
+/build/
+/app/build/
+local.properties
+*.iml
+.idea/
+# Firebase credentials (never commit)
+app/google-services.json
+# Signing keys
+*.jks
+*.keystore
